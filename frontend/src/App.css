@@ -1,0 +1,253 @@
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* FITCORE BRAND COLORS */
+  --primary: #2563eb;       /* Vibrant Blue */
+  --primary-hover: #1d4ed8; /* Darker Blue for hover */
+  --bg-body: #f8fafc;       /* Lightest Slate background */
+  --bg-card: #ffffff;       /* Pure White */
+  --text-main: #0f172a;     /* Deep Dark Slate for main text */
+  --text-sub: #64748b;      /* Muted Slate for subtitles */
+  --border: #e2e8f0;        /* Light Grey border */
+  --radius: 16px;           /* Rounded corners */
+  --shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.enterprise-badge {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-main);
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* --- Main Layout --- */
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 650px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin: 0 0 16px 0;
+  line-height: 1.1;
+  color: var(--text-main);
+}
+
+.highlight {
+  color: var(--primary);
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-sub);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* --- Interface Card --- */
+.interface-card {
+  background: var(--bg-card);
+  width: 100%;
+  max-width: 550px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 8px;
+  border: 1px solid var(--border);
+}
+
+/* Tabs */
+.tabs-header {
+  display: flex;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: var(--text-sub);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: white;
+  color: var(--primary);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.card-body {
+  padding: 0 24px 24px 24px;
+}
+
+/* --- Inputs & Forms (FIXED) --- */
+.input-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-main);
+}
+
+/* FIX: White background, clean borders */
+.text-area, .prompt-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border);
+  background-color: white; /* Force white background */
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: var(--text-main); /* Dark text */
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.text-area {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.text-area:focus, .prompt-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Placeholder text color */
+::placeholder {
+  color: #94a3b8;
+}
+
+/* File Upload Zone */
+.upload-zone {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+  cursor: pointer;
+  background: #f8fafc;
+  transition: all 0.2s;
+  margin-bottom: 24px;
+}
+
+.upload-zone:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.upload-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.upload-text {
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.upload-subtext {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+}
+
+/* --- Buttons (FIXED) --- */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  /* FIX: Use vibrant primary blue */
+  background: var(--primary); 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover); /* Darker blue on hover */
+}
+
+.btn-primary:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* --- Results --- */
+.result-section {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 40px;
+  background: white;
+  padding: 32px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.markdown-body {
+  line-height: 1.7;
+  color: var(--text-main);
+}
+
+.markdown-body pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+  margin: 0;
+}
